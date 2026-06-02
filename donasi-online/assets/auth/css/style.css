@@ -1,0 +1,207 @@
+/* Custom Styles for Donasi Online Login & Register */
+
+:root {
+  --primary-color: rgba(249, 195, 123, 1);
+  --primary-hover: rgba(235, 175, 95, 1);
+  --primary-light: rgba(249, 195, 123, 0.15);
+  --text-dark: #2d3748;
+  --text-muted: #718096;
+  --bg-gradient: linear-gradient(135deg, #f6f9fc 0%, #edf2f7 100%);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(rgba(209, 207, 207, 0.45)), url("/donasi-online/assets/auth/img/auth.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card Container styling mimicking the clean desktop split layout */
+.auth-container {
+  backdrop-filter: blur(50px);
+  border-radius: 20px;
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.05),
+    0 5px 15px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+  max-width: 1000px;
+  width: 100%;
+  min-height: 580px;
+}
+
+/* Left Side Illustration Panel */
+.auth-illustration-sidebar {
+  background-color: var(--primary-light);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  overflow: hidden;
+}
+
+/* Abstract Background Shapes mimicking the waves/blobs in user's image */
+.auth-illustration-sidebar::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(249, 195, 123, 0.2);
+  border-radius: 50%;
+  top: -100px;
+  left: -100px;
+}
+
+.auth-illustration-sidebar::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: rgba(249, 195, 123, 0.3);
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  bottom: -50px;
+  right: -50px;
+}
+
+/* Form Panel Styling */
+.auth-form-panel {
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-title {
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+/* Form Controls Custom Design */
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label {
+  color: var(--primary-hover);
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(249, 195, 123, 0.25);
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2e8f0;
+}
+
+/* Button Custom Styles */
+.btn-primary-custom {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover,
+.btn-primary-custom:focus {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(249, 195, 123, 0.3);
+}
+
+.btn-outline-custom {
+  background-color: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--primary-light);
+  color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+/* Social Login Buttons */
+.social-login-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 8px;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+  text-decoration: none;
+  background: #fff;
+}
+
+.social-login-btn:hover {
+  background-color: #f8fafc;
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  transform: scale(1.05);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 25px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.divider:not(:empty)::before {
+  margin-right: 0.5em;
+}
+
+.divider:not(:empty)::after {
+  margin-left: 0.5em;
+}
+
+.forgot-link {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.forgot-link:hover {
+  color: var(--primary-hover);
+}
+
+/* Form Validation styles */
+.invalid-feedback {
+  font-size: 0.8rem;
+}
